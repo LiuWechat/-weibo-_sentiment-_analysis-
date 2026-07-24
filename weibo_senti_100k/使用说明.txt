@@ -1,0 +1,1 @@
+将weibo_senti_100k.csv从文件夹/压缩包中提出，放在project项目下的weibo_senti_100k文件目录下
